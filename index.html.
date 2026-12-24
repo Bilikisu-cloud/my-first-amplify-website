@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+            text-align: center;
+            padding: 60px 20px;
+            color: #263445;
+        }
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 40px 25px;
+            border-radius: 12px;
+        }
+        h1 { color: #1769aa; }
+        p { line-height: 1.7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My First Website!</h1>
+        <p>Hello! I am learning how to build and host websites using AWS.</p>
+        <p>This website was created with HTML and CSS.</p>
+        <h3>My AWS Amplify Project</h3>
+        <p>Successfully learning cloud hosting one step at a time.</p>
+    </div>
+</body>
+</html>
