@@ -1,8 +1,9 @@
 
+
 {
   "name": "my-first-amplify-website",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo Static website ready"
+    "build": "mkdir -p dist && cp index.html dist/index.html"
   }
 }
